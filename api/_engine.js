@@ -7,7 +7,7 @@ const net = require("net");
 const BACKEND_URL = (process.env.CRAWLER_BACKEND_URL || process.env.GO_MASTER_URL || "").replace(/\/+$/, "");
 const ADMIN_TOKEN = process.env.ADMIN_API_TOKEN || "";
 const ENABLE_PROD_RESET = String(process.env.ENABLE_PRODUCTION_RESET || "").toLowerCase() === "true";
-const USER_AGENT = "DistributedCrawler/2.0 (+https://github.com/Pushpit1/distributed-crawler)";
+const USER_AGENT = "DistributedCrawler/2.0 (+https://github.com/omikagupta/distributed-crawler-)";
 const MAX_URL_LEN = 2048;
 const MAX_BODY_BYTES = 5 * 1024 * 1024; // 5 MB serverless safety cap
 

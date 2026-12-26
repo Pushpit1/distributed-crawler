@@ -2,7 +2,7 @@
 **Document:** `docs/PROJECT_AUDIT.md`  
 **Audit Revision:** 2.0 (Deep Source-Level Code Verification)  
 **Auditor:** Principal Software & Distributed Systems Architect  
-**Repository:** [https://github.com/Pushpit1/distributed-crawler](https://github.com/Pushpit1/distributed-crawler)
+**Repository:** [https://github.com/omikagupta/distributed-crawler-](https://github.com/omikagupta/distributed-crawler-)
 
 ---
 

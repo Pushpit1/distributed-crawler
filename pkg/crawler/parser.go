@@ -52,7 +52,7 @@ type Parser struct {
 // NewParser creates a Parser with customizable timeout, user-agent, SSRF-safe transport, and safe redirects.
 func NewParser(timeout time.Duration, userAgent string) *Parser {
 	if userAgent == "" {
-		userAgent = "DistributedCrawler/2.0 (+https://github.com/Pushpit1/distributed-crawler)"
+		userAgent = "DistributedCrawler/2.0 (+https://github.com/omikagupta/distributed-crawler-)"
 	}
 
 	return &Parser{
